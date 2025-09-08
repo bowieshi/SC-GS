@@ -1,0 +1,4 @@
+# ninja log v5
+0	4750	1756751077534913847	/media/boao/Data/hoi/SC-GS/submodules/simple-knn/build/temp.linux-x86_64-cpython-310/simple_knn.o	857262d618a3877
+0	7387	1756751080170881678	/media/boao/Data/hoi/SC-GS/submodules/simple-knn/build/temp.linux-x86_64-cpython-310/ext.o	63f47820c21afb40
+1	22909	1756751095690692580	/media/boao/Data/hoi/SC-GS/submodules/simple-knn/build/temp.linux-x86_64-cpython-310/spatial.o	53120f3e80eabce3
